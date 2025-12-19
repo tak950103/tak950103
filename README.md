@@ -1,18 +1,18 @@
-# Takumi Tamaki（玉置 伎） / Software Engineer
+# Takumi Tamaki / Software Engineer
 
 要件定義〜設計・実装・試験・導入支援・運用保守まで、一気通貫で推進します。  
-WPF（C#）を軸に、現場業務に沿ったUI設計と長期安定稼働（例外設計 / ログ / 復帰 / 設定外部化）を重視した開発が強みです。  
-個人開発では iOS/Android アプリも開発しています。
+WPF（C#）を軸に、現場業務に沿った設計とユーザー目線を重視した開発が強みです。  
+個人開発では iOSアプリも開発しています。
 
 - 🔗 Portfolio: https://tak950103.github.io/my-portfolio
 - 🧑‍💻 GitHub: https://github.com/tak950103
-- 🍎 Apps: [（よみポン）](https://apps.apple.com/jp/app/%E3%82%88%E3%81%BF%E3%83%9D%E3%83%B3/id6752224574)
-  
+- 🍎 Apps: https://apps.apple.com/jp/app/%E3%82%88%E3%81%BF%E3%83%9D%E3%83%B3/id6752224574
+
 ---
 
 ## Strengths
 - 要件整理・優先度付け / 関係者調整・合意形成
-- 運用を見据えた設計（例外・ログ・通信復帰・設定の外部化）
+- 運用を見据えた設計
 - 非IT層にも伝わる説明で、導入〜運用定着まで支援
 - 個人開発：アプリ企画〜実装〜公開〜改善まで自走
 
@@ -45,9 +45,3 @@ WPF（C#）を軸に、現場業務に沿ったUI設計と長期安定稼働（�
 - Repo: https://github.com/tak950103/ocr-test-app
 
 ---
-
-## Tech Stack
-- Backend/Business: C#, .NET, WPF, SQL
-- Frontend: React, Vite, JavaScript
-- Mobile: Swift / Kotlin（Compose）
-- ML: PyTorch, ONNX, ML Kit
