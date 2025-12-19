@@ -6,22 +6,13 @@ WPF（C#）を軸に、現場業務に沿った設計とユーザー目線を重
 
 - 🔗 Portfolio: https://tak950103.github.io/my-portfolio
 - 🧑‍💻 GitHub: https://github.com/tak950103
-- 🍎 Apps: https://apps.apple.com/jp/app/%E3%82%88%E3%81%BF%E3%83%9D%E3%83%B3/id6752224574
-
----
-
-## Strengths
-- 要件整理・優先度付け / 関係者調整・合意形成
-- 運用を見据えた設計
-- 非IT層にも伝わる説明で、導入〜運用定着まで支援
-- 個人開発：アプリ企画〜実装〜公開〜改善まで自走
 
 ---
 
 ### 📚 子ども向け読書管理アプリ（読書記録・スタンプ・おすすめ）
 - ISBNスキャン/手入力 → API連携で書誌情報取得（openBD 等）
 - 読書履歴・達成状況（月別/最多）・スタンプラリー表示
-- おすすめ本表示（LLM連携）
+- おすすめ本表示
 - Repo: https://github.com/tak950103/book-manager-app
 
 ### 🖥️ RawInput：複数スキャナ入力識別（WPF）
@@ -30,13 +21,13 @@ WPF（C#）を軸に、現場業務に沿った設計とユーザー目線を重
 - Repo: https://github.com/tak950103/raw-input-scanner-app
 
 ### 🔎 手書き/印字 文字認識 一致判定（ONNX + WPF）
-- PyTorch学習→ONNX変換、セル分割（25×12）して分類・一致判定
+- PyTorch学習→ONNX変換、セル分割して分類・一致判定
 - 一致/不一致の集計・プレビュー表示
 - Repo: https://github.com/tak950103/compare-app
 
 ### 🧑‍🏫 教員支援システム（フロントエンドデモ / React + Vite）
 - 時間割/カレンダー/ToDo/検索/設定など、現場想定のUI
-- react-router-dom / Hooks / 画面構成と操作性を重視
+- 画面構成と操作性を重視
 - Repo: https://github.com/tak950103/teacher-demo-app
 
 ### 📱 OCR + バーコード比較（Android / Kotlin）
